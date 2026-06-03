@@ -1,0 +1,2 @@
+﻿experiment,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1
+textcnn,0.9525,0.9529074801319627,0.9524999999999999,0.9520855019157324,0.9529074801319628,0.9525,0.9520855019157323

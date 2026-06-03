@@ -1,0 +1,28 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE files
+.idea/
+
+# Large local data archives and datasets
+*.rar
+文本分类/
+文本分类（新闻语料）/
+
+# Hugging Face/model caches
+models/
+
+# Trained model checkpoints and large generated internals
+outputs/**/models/
+outputs/**/predictions/
+outputs/**/tmp/
+outputs/**/rendered/
+
+# Office temporary files and local document backups
+~$*.docx
+outputs/paper/*backup*.docx
+
+# Keep experiment reports/figures/summaries and paper artifacts tracked.

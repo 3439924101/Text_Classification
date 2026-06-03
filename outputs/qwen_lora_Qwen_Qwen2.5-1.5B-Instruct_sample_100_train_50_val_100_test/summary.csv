@@ -1,0 +1,2 @@
+﻿experiment,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1
+qwen_lora,0.939,0.9432004436420012,0.9390000000000001,0.9389692126129509,0.9432004436420014,0.939,0.938969212612951

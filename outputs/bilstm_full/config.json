@@ -1,0 +1,41 @@
+{
+  "model": "bilstm",
+  "data_dir": "C:\\pycharm\\NLP_homework2\\文本分类（新闻语料）",
+  "output_dir": "C:\\pycharm\\NLP_homework2\\outputs\\bilstm_full",
+  "max_train_per_class": null,
+  "max_val_per_class": null,
+  "max_test_per_class": null,
+  "vocab_size": 50000,
+  "max_len": 256,
+  "embedding_dim": 128,
+  "num_filters": 128,
+  "filter_sizes": [
+    3,
+    4,
+    5
+  ],
+  "hidden_size": 128,
+  "num_layers": 1,
+  "dropout": 0.5,
+  "batch_size": 128,
+  "epochs": 8,
+  "lr": 0.001,
+  "patience": 2,
+  "device": "cuda",
+  "torch_version": "2.5.1+cu121",
+  "cuda_available": true,
+  "cuda_device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "random_seed": 42,
+  "classes": [
+    "体育",
+    "娱乐",
+    "家居",
+    "房产",
+    "教育",
+    "时尚",
+    "时政",
+    "游戏",
+    "科技",
+    "财经"
+  ]
+}

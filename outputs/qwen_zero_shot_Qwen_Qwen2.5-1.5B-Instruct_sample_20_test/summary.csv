@@ -1,0 +1,2 @@
+﻿experiment,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1
+qwen_zero_shot,0.7,0.7280049084192307,0.7,0.6685328173860652,0.7280049084192306,0.7,0.6685328173860653

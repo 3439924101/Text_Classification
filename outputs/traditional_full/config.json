@@ -1,0 +1,11 @@
+{
+  "data_dir": "C:\\pycharm\\NLP_homework2\\文本分类（新闻语料）",
+  "output_dir": "C:\\pycharm\\NLP_homework2\\outputs\\traditional_full",
+  "max_train_per_class": null,
+  "max_test_per_class": null,
+  "max_features": 20000,
+  "textrank_top_k": 30,
+  "decision_tree_max_depth": 80,
+  "run": "all",
+  "random_seed": 42
+}

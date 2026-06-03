@@ -1,0 +1,2 @@
+﻿experiment,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1
+bert,0.967,0.9672247024491867,0.967,0.9668813636197319,0.9672247024491869,0.967,0.9668813636197321

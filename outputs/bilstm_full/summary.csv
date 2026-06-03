@@ -1,0 +1,2 @@
+﻿experiment,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1
+bilstm,0.9063,0.9070221110155469,0.9063000000000001,0.9044818777999485,0.907022111015547,0.9063,0.9044818777999486

@@ -1,0 +1,32 @@
+{
+  "model": "bert",
+  "model_name": "bert-base-chinese",
+  "data_dir": "C:\\pycharm\\NLP_homework2\\文本分类（新闻语料）",
+  "output_dir": "C:\\pycharm\\NLP_homework2\\outputs\\bert_bert-base-chinese_full",
+  "max_train_per_class": null,
+  "max_val_per_class": null,
+  "max_test_per_class": null,
+  "max_len": 256,
+  "batch_size": 16,
+  "epochs": 3,
+  "lr": 2e-05,
+  "patience": 1,
+  "local_files_only": true,
+  "device": "cuda",
+  "torch_version": "2.5.1+cu121",
+  "cuda_available": true,
+  "cuda_device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "random_seed": 42,
+  "classes": [
+    "体育",
+    "娱乐",
+    "家居",
+    "房产",
+    "教育",
+    "时尚",
+    "时政",
+    "游戏",
+    "科技",
+    "财经"
+  ]
+}
